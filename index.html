@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARYAN SARRAF | Creative Video Editor & Colorist</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor Trail -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Ambient Background Glows -->
+    <div class="glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">ARYAN</span>.SARRAF
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#work" class="nav-link active">Work</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link btn-talk">Let's Talk</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tagline"><span class="dot"></span> Available for Freelance & Contract</span>
+                    <h1 class="hero-title">
+                        CRAFTING <span class="text-gradient">CINEMATIC</span> STORIES THROUGH DIGITAL MOTION
+                    </h1>
+                    <p class="hero-description">
+                        Hi, I'm Aryan Sarraf. I transform raw footage into premium, high-impact stories. Specializing in cinematic editing, narrative pacing, and advanced color grading.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#work" class="btn btn-primary">
+                            <span>Explore Work</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <button class="btn btn-secondary play-showreel-btn" data-video-src="https://youtube.com/shorts/RRL4fZtQ8qU?feature=share">
+                            <span class="play-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                            </span>
+                            <span>Play Showreel</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Interactive Hero Reel Card -->
+                <div class="hero-media-wrapper reveal-on-scroll">
+                    <div class="hero-media-card play-showreel-btn" data-video-src="https://youtube.com/shorts/RRL4fZtQ8qU?feature=share">
+                        <div class="card-overlay"></div>
+                        <video class="hero-reel-video" src="web/showreel.mp4" poster="assets/thumb-cinematic.png" muted loop autoplay playsinline preload="metadata"></video>
+                        <div class="play-pulse-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </div>
+                        <span class="showreel-label">WATCH REEL - 2026</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Sidebar -->
+            <div class="social-sidebar">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="https://vimeo.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Vimeo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 12c0 3.05-3.65 8.4-4.96 10.4-.6 1-1.63 1.6-2.78 1.6-1.57 0-2.85-1.28-2.85-2.85 0-.46.11-.9.31-1.3l1.83-3.67c.32-.64.49-1.35.49-2.08a4 4 0 0 0-4-4c-.73 0-1.44.17-2.08.49l-3.67 1.83C4.9 12.11 4.46 12 4 12c-1.57 0-2.85-1.28-2.85-2.85 0-1.15.6-2.18 1.6-2.78C4.76 5.06 10.11 1.41 13.15 1.41c3.2 0 5.85 2.65 5.85 5.85 0 .73-.17 1.44-.49 2.08l-1.83 3.67c-.32.64-.49 1.35-.49 2.08a2 2 0 0 0 2 2c.46 0 .9-.11 1.3-.31l3.67-1.83c.6-.3 1.15-.49 2.08-.49 1.57 0 2.85 1.28 2.85 2.85z"></path></svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="work-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Selected Masterpieces</h2>
+                    <p class="section-description">A curated selection of video editing, color grading, and visual effects projects across multiple formats.</p>
+                </div>
+
+                <!-- Filtering Tabs -->
+                <div class="filter-container reveal-on-scroll">
+                    <button class="filter-btn active" data-filter="all">All Work</button>
+                    <button class="filter-btn" data-filter="cinematic">Cinematic</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="real-estate">Real Estate</button>
+                    <button class="filter-btn" data-filter="motion">Motion Graphics</button>
+                </div>
+
+                <!-- Work Grid -->
+                <div class="work-grid">
+                    
+                    <!-- Item 1: Cinematic -->
+                    <div class="work-card reveal-on-scroll" data-category="cinematic">
+                        <div class="work-img-wrapper">
+                            <video class="work-video-preview" src="web/cinematic.mp4" poster="assets/thumb-cinematic.png" muted loop playsinline preload="metadata"></video>
+                            <div class="work-overlay">
+                                <button class="play-btn-circle" data-video-src="https://youtu.be/LGZPNGzwG60?si=Y8eUsL6c3MFbZsHr" data-project-title="Cinematic Showcase" data-project-desc="Cinematic short film exploring moody environments. Color-graded using low-contrast palettes to highlight structural details and evoke strong atmosphere.">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <span class="work-category">Cinematic Travel</span>
+                            <h3 class="work-title">Cinematic Showcase</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Commercial -->
+                    <div class="work-card reveal-on-scroll" data-category="commercial">
+                        <div class="work-img-wrapper">
+                            <video class="work-video-preview" src="web/commercial.mp4" poster="assets/thumb-commercial.png" muted loop playsinline preload="metadata"></video>
+                            <div class="work-overlay">
+                                <button class="play-btn-circle" data-video-src="https://www.instagram.com/reel/DYw6Iias0Q4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" data-project-title="Commercial Brand Reel" data-project-desc="High-octane commercial edit for global and independent brands. Features rapid match cuts, audio-driven transitions, and intense professional grading.">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <span class="work-category">Commercial</span>
+                            <h3 class="work-title">Commercial Brand Reel</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Real Estate -->
+                    <div class="work-card reveal-on-scroll" data-category="real-estate">
+                        <div class="work-img-wrapper">
+                            <video class="work-video-preview" src="web/music.mp4" poster="assets/thumb-music.png" muted loop playsinline preload="metadata"></video>
+                            <div class="work-overlay">
+                                <button class="play-btn-circle" data-video-src="https://youtube.com/shorts/7C89ijP94-k?si=Z8R2_2AaKWSMvXqx" data-project-title="Luxury Real Estate Tour" data-project-desc="High-end real estate video edit highlighting architecture, spatial flow, and property details. Features stabilized pacing, atmospheric color grading, and ambient sound design.">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <span class="work-category">Real Estate Tour</span>
+                            <h3 class="work-title">Luxury Real Estate Tour</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Motion Graphics -->
+                    <div class="work-card reveal-on-scroll" data-category="motion">
+                        <div class="work-img-wrapper">
+                            <video class="work-video-preview" src="web/motion.mp4" poster="assets/thumb-motion.png" muted loop playsinline preload="metadata"></video>
+                            <div class="work-overlay">
+                                <button class="play-btn-circle" data-video-src="https://youtube.com/shorts/oz166qmnLpo?feature=share" data-project-title="Motion Design & Visual FX" data-project-desc="Abstract motion design featuring modern geometry, lighting overlays, kinetic typography, and complex visual effects modeling.">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <span class="work-category">Motion Graphics</span>
+                            <h3 class="work-title">Motion Design & Visual FX</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">What I Do</span>
+                    <h2 class="section-title">Creative Services</h2>
+                    <p class="section-description">A combination of technical expertise and creative storytelling to make every project unforgettable.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1: Cinematic Editing -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line x1="7" y1="2" x2="7" y2="22"></line><line x1="17" y1="2" x2="17" y2="22"></line><line x1="2" y1="12" x2="22" y2="12"></line><line x1="2" y1="7" x2="7" y2="7"></line><line x1="2" y1="17" x2="7" y2="17"></line><line x1="17" y1="17" x2="22" y2="17"></line><line x1="17" y1="7" x2="22" y2="7"></line></svg>
+                        </div>
+                        <h3 class="service-title">Cinematic Editing</h3>
+                        <p class="service-description">Pacing, story architecture, and seamless rhythm. Transforming raw, unstructured sequences into narratives that hook and keep attention.</p>
+                    </div>
+
+                    <!-- Service 2: Color Grading -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10z"></path><path d="M12 2v20"></path></svg>
+                        </div>
+                        <h3 class="service-title">Color Grading</h3>
+                        <p class="service-description">Advanced DaVinci Resolve color correction, matching cameras, skin tone enhancement, and creating unique stylistic color palettes that set the tone.</p>
+                    </div>
+
+                    <!-- Service 3: Sound Design & Foley -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        </div>
+                        <h3 class="service-title">Sound Design</h3>
+                        <p class="service-description">Immersive foley overlays, atmospheric soundscapes, audio cleanup, and visual-to-audio synchronization that double the emotional weight of visual cuts.</p>
+                    </div>
+
+                    <!-- Service 4: Motion Design -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3 class="service-title">Motion Graphics</h3>
+                        <p class="service-description">Stunning intro/outro transitions, kinetic typography, user interface simulations, and customized titles that integrate cleanly into raw footage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Packages</span>
+                    <h2 class="section-title">Pricing Packages</h2>
+                    <p class="section-description">Choose the perfect package to elevate your video content. Transparent pricing with no hidden fees.</p>
+                </div>
+
+                <!-- Pricing Cards Grid -->
+                <div class="pricing-grid reveal-on-scroll">
+                    <!-- Starter Card -->
+                    <div class="pricing-card">
+                        <div class="pricing-card-header">
+                            <span class="package-badge starter-badge">STARTER</span>
+                            <h3 class="package-name">Starter</h3>
+                            <p class="package-desc">Perfect for: Short-form content, reels, TikToks, YouTube Shorts</p>
+                            <div class="package-price">
+                                <span class="currency">₹</span><span class="price-val">700</span>
+                            </div>
+                        </div>
+                        <div class="pricing-card-body">
+                            <ul class="package-features">
+                                <li><span class="check-icon">✓</span> Basic cuts & trimming</li>
+                                <li><span class="check-icon">✓</span> Royalty-free SFX</li>
+                                <li><span class="check-icon">✓</span> Simple transitions</li>
+                                <li><span class="check-icon">✓</span> Engaging subtitles/captions</li>
+                                <li><span class="check-icon">✓</span> Basic color correction</li>
+                                <li><span class="check-icon">✓</span> 1080p export</li>
+                                <li><span class="check-icon">✓</span> 1 revision</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card-footer">
+                            <a href="#contact" class="btn btn-secondary pricing-btn">Choose Starter</a>
+                        </div>
+                    </div>
+
+                    <!-- Creator Pro Card -->
+                    <div class="pricing-card popular">
+                        <div class="popular-tag">MOST POPULAR</div>
+                        <div class="pricing-card-header">
+                            <span class="package-badge pro-badge">CREATOR PRO</span>
+                            <h3 class="package-name">Creator Pro</h3>
+                            <p class="package-desc">Perfect for: Creators who want higher retention and a polished look</p>
+                            <div class="package-price">
+                                <span class="currency">₹</span><span class="price-val">1,500</span>
+                            </div>
+                        </div>
+                        <div class="pricing-card-body">
+                            <ul class="package-features">
+                                <li class="feature-highlight"><span class="check-icon">✓</span> Everything in Basic</li>
+                                <li><span class="check-icon">✓</span> Advanced motion graphics</li>
+                                <li><span class="check-icon">✓</span> Dynamic zooms & transitions</li>
+                                <li><span class="check-icon">✓</span> Premium SFX integration</li>
+                                <li><span class="check-icon">✓</span> Animated subtitles</li>
+                                <li><span class="check-icon">✓</span> Professional color grading</li>
+                                <li><span class="check-icon">✓</span> Background music syncing</li>
+                                <li><span class="check-icon">✓</span> Hook-focused editing for engagement</li>
+                                <li><span class="check-icon">✓</span> 2 revisions</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card-footer">
+                            <a href="#contact" class="btn btn-primary pricing-btn">Choose Creator Pro</a>
+                        </div>
+                    </div>
+
+                    <!-- Elite Documentary Card -->
+                    <div class="pricing-card">
+                        <div class="pricing-card-header">
+                            <span class="package-badge elite-badge">ELITE DOCUMENTARY</span>
+                            <h3 class="package-name">Elite Documentary</h3>
+                            <p class="package-desc">Perfect for: YouTube videos, documentaries, brand content, high-end reels</p>
+                            <div class="package-price">
+                                <span class="currency">₹</span><span class="price-val">3,000</span>
+                            </div>
+                        </div>
+                        <div class="pricing-card-body">
+                            <ul class="package-features">
+                                <li class="feature-highlight"><span class="check-icon">✓</span> Everything in Professional</li>
+                                <li><span class="check-icon">✓</span> Cinematic motion design</li>
+                                <li><span class="check-icon">✓</span> Custom animations</li>
+                                <li><span class="check-icon">✓</span> Advanced sound design</li>
+                                <li><span class="check-icon">✓</span> Premium color grading</li>
+                                <li><span class="check-icon">✓</span> B-roll integration</li>
+                                <li><span class="check-icon">✓</span> Storytelling-focused editing</li>
+                                <li><span class="check-icon">✓</span> Retention optimization</li>
+                                <li><span class="check-icon">✓</span> Thumbnail consultation</li>
+                                <li><span class="check-icon">✓</span> Priority delivery</li>
+                                <li><span class="check-icon">✓</span> Unlimited minor revisions</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card-footer">
+                            <a href="#contact" class="btn btn-secondary pricing-btn">Choose Elite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Table Wrapper -->
+                <div class="comparison-wrapper reveal-on-scroll">
+                    <h3 class="comparison-title">Compare Features</h3>
+                    <div class="comparison-table-container">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>Features</th>
+                                    <th>Starter <span class="price-sub">₹700</span></th>
+                                    <th>Creator Pro <span class="price-sub">₹1,500</span></th>
+                                    <th>Elite Documentary <span class="price-sub">₹3,000</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="feature-label">Basic Editing</td>
+                                    <td><span class="table-check">✓</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">SFX</td>
+                                    <td><span class="table-check">✓</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Motion Design</td>
+                                    <td>Basic</td>
+                                    <td class="pro-text">Advanced</td>
+                                    <td class="elite-text">Custom</td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Subtitles</td>
+                                    <td>Basic</td>
+                                    <td class="pro-text">Animated</td>
+                                    <td class="elite-text">Premium Animated</td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Color Grading</td>
+                                    <td>Basic</td>
+                                    <td class="pro-text">Professional</td>
+                                    <td class="elite-text">Cinematic</td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Engagement Optimization</td>
+                                    <td><span class="table-dash">—</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Sound Design</td>
+                                    <td><span class="table-dash">—</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Storytelling Enhancement</td>
+                                    <td><span class="table-dash">—</span></td>
+                                    <td><span class="table-dash">—</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Revisions</td>
+                                    <td>1</td>
+                                    <td>2</td>
+                                    <td class="elite-text">Unlimited Minor</td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-label">Delivery Priority</td>
+                                    <td><span class="table-dash">—</span></td>
+                                    <td><span class="table-dash">—</span></td>
+                                    <td><span class="table-check">✓</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container about-container">
+                
+                <div class="about-image-wrapper reveal-on-scroll">
+                    <div class="about-img-card">
+                        <img src="assets/avatar.png" alt="Aryan Sarraf Portrait" class="about-avatar">
+                        <div class="about-img-frame"></div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="section-header reveal-on-scroll" style="text-align: left; margin-bottom: 2rem;">
+                        <span class="section-subtitle">The Creator</span>
+                        <h2 class="section-title">Behind the Screen</h2>
+                    </div>
+                    
+                    <p class="about-text reveal-on-scroll">
+                        I am Aryan Sarraf, a digital creator and professional video editor based in India. With over 6 years of experience in agency and freelance environments, I look at every project not just as a set of clips to glue together, but as a narrative canvas.
+                    </p>
+                    
+                    <p class="about-text reveal-on-scroll">
+                        I balance technical precision in color grading and audio editing with a creative approach to rhythm, visual structure, and pacing. Whether it's a 15-second fast-paced social commercial or a 30-minute documentary, I deliver high-end, polished output tailored to your audience.
+                    </p>
+
+                    <blockquote class="about-quote reveal-on-scroll">
+                        "Every frame has a heartbeat. My job is to find it and sync it with the audience."
+                    </blockquote>
+
+                    <!-- Tools Grid -->
+                    <div class="gear-stack reveal-on-scroll">
+                        <h4 class="gear-stack-title">My Toolkit</h4>
+                        <div class="gear-badges">
+                            <span class="gear-badge">Premiere Pro</span>
+                            <span class="gear-badge">DaVinci Resolve</span>
+                            <span class="gear-badge">After Effects</span>
+                            <span class="gear-badge">Audition</span>
+                            <span class="gear-badge">Photoshop</span>
+                            <span class="gear-badge">Blender</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    
+                    <div class="contact-info-panel reveal-on-scroll">
+                        <span class="section-subtitle">Let's Connect</span>
+                        <h2 class="section-title">Start a Project</h2>
+                        <p class="contact-desc">
+                            Looking to elevate your next film, advertisement, or creative visual product? Drop me a message and let's bring it to life.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:aryansarraf74@gmail.com" class="detail-link">aryansarraf74@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Call Me</span>
+                                    <a href="tel:+918252861991" class="detail-link">+91 82528 61991</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Footer bottom details -->
+                        <div class="footer-bottom">
+                            <p class="copyright">&copy; 2026 Aryan Sarraf. Built with Passion.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel reveal-on-scroll">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Jane Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="e.g. jane@company.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="project-type" class="form-label">Project Type</label>
+                                    <select id="project-type" name="project-type" class="form-input select-input">
+                                        <option value="cinematic">Cinematic Editing</option>
+                                        <option value="commercial">Commercial/Brand Video</option>
+                                        <option value="real-estate">Real Estate Video</option>
+                                        <option value="motion-graphics">Motion Design</option>
+                                        <option value="color-grading">Color Grading</option>
+                                        <option value="other">Other / Custom Collaboration</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Project Details</label>
+                                    <textarea id="message" name="message" rows="5" class="form-input textarea-input" placeholder="Tell me about your project, timeline, and goals..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+
+                            <div id="form-status" class="form-status-message"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Popup Modal -->
+    <div id="video-modal" class="modal-wrapper" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content-container">
+            <button class="modal-close-btn" aria-label="Close modal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            
+            <div class="modal-body">
+                <div class="video-iframe-container">
+                    <!-- HTML5 Video Player for local video files -->
+                    <video id="modal-video-player" src="" controls playsinline></video>
+                </div>
+                
+                <div class="modal-details">
+                    <div class="modal-header-row">
+                        <h3 id="modal-project-title" class="modal-title">Project Title</h3>
+                        <a id="modal-project-link" class="btn btn-primary modal-action-btn" href="" target="_blank" rel="noopener noreferrer">
+                            <span>Watch Original</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                    <p id="modal-project-desc" class="modal-description">Project description goes here...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Entry -->
+    <script src="script.js"></script>
+</body>
+</html>
